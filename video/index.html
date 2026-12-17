@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>TwinVerse AI: pitch video</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#070b1f;color:#eaf0ff;min-height:100vh;padding:28px 16px;
+  background-image:radial-gradient(circle at 10% 0,rgba(139,92,255,.35),transparent 45%),radial-gradient(circle at 95% 100%,rgba(10,166,214,.35),transparent 45%)}
+.w{max-width:1000px;margin:0 auto}
+h1{font-size:34px;letter-spacing:-1px}h1 span{background:linear-gradient(90deg,#22e3ff,#8b5cff 60%,#ff5ca8);-webkit-background-clip:text;background-clip:text;color:transparent}
+p{color:#93a0c8;margin:6px 0 18px}
+.tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+button,a.b{font:inherit;font-weight:600;font-size:14px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#eaf0ff;cursor:pointer;text-decoration:none}
+button.on{background:linear-gradient(135deg,#22e3ff,#8b5cff);color:#04101f;border-color:transparent}
+video{width:100%;border-radius:18px;background:#000;display:block;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+small{display:block;color:#93a0c8;margin-top:14px;font-size:12.5px;line-height:1.5}
+</style></head><body><div class="w">
+<h1><span>TwinVerse AI</span></h1>
+<p>See the future, before you decide. A pitch by Aparna Kharbanda.</p>
+<div class="tabs">
+  <button class="on" data-v="twinverse-short.mp4">Short version (1 min 35 s)</button>
+  <button data-v="twinverse-full.mp4">Full version (3 min 41 s)</button>
+  <a class="b" href="../">Open the app ›</a>
+</div>
+<video id="v" src="twinverse-short.mp4" controls playsinline preload="metadata"></video>
+<small>The voice in this video is an AI copy of Aparna's own voice. The app is a working demo built on simple rules and made-up data. It is not medical advice.</small>
+</div>
+<script>
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{document.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));const v=document.getElementById('v');v.src=b.dataset.v;v.play()});
+</script></body></html>
